@@ -1,6 +1,6 @@
 x = input()
 y = x.lower()
-if 'хорошfff' in y:
+if 'хорошfffxxx' in y:
     print('YES')
 else:
     print('NO')
